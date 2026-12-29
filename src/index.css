@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-velora-teal-deep: #082C2E;
+  --color-velora-teal-dark: #061C20;
+  --color-velora-copper-burnt: #B96F48;
+  --color-velora-copper-soft: #D69A72;
+  --color-velora-ivory: #F4EBDD;
+  --color-velora-champagne: #D9B99A;
+  --color-velora-charcoal: #111719;
+
+  --font-brand: 'Cinzel', serif;
+  --font-editorial: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-script: 'Alex Brush', cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+/* Custom copper and teal luxury scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #061C20;
+}
+::-webkit-scrollbar-thumb {
+  background: #082C2E;
+  border-radius: 9999px;
+  border: 1px solid rgba(185, 111, 72, 0.35);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B96F48;
+}
+
+.copper-glow {
+  box-shadow: 0 0 30px rgba(185, 111, 72, 0.45);
+}
+
+.copper-glow-sm {
+  box-shadow: 0 0 15px rgba(185, 111, 72, 0.35);
+}
+
+.copper-border-glow {
+  box-shadow: 0 0 25px -2px rgba(185, 111, 72, 0.65), inset 0 0 16px -3px rgba(185, 111, 72, 0.3);
+}
+
+.copper-gradient-text {
+  background: linear-gradient(135deg, #F4EBDD 0%, #D69A72 45%, #B96F48 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.teal-card-glass {
+  background: rgba(8, 44, 46, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(214, 154, 114, 0.24);
+}
+
+.copper-badge {
+  background: linear-gradient(135deg, #B96F48 0%, #8E4A28 100%);
+  border: 1px solid rgba(244, 235, 221, 0.3);
+}
+

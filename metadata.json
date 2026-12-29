@@ -1,0 +1,6 @@
+{
+  "name": "Velora Jackets",
+  "description": "Velora Jackets — Premium Luxury Fashion E-Commerce. Wear Confidence. Live in Style. Discover handcrafted leather, puffer, varsity, denim, hooded jackets, and winter coats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
